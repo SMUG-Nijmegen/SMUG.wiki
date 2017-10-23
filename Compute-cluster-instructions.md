@@ -4,7 +4,7 @@ Submit jobs with `qsub my_script.sge`
 Delete jobs with `qdel unique_job_name` or `qdel job_id_number`  
 Display the status of your jobs with `qstat` (use `qstat -f` for more details)  
 Display active jobs from all users with `qhost -j`  
-Log on to a node directly with `qlogin -q [queue]`
+Log on to nodes directly with `qlogin -q [queue]`
 ## SGE script
 In its most basic form, an SGE script looks like this:
 
